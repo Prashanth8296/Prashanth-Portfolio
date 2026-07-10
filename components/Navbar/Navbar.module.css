@@ -1,0 +1,54 @@
+.nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 60px;
+
+    backdrop-filter:blur(15px);
+
+    background:rgba(0,0,0,.35);
+
+    z-index:1000;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+    color:#ff8a00;
+}
+
+.links{
+    display:flex;
+    gap:35px;
+}
+
+.links a{
+    color:white;
+    transition:.3s;
+}
+
+.links a:hover{
+    color:#ff8a00;
+}
+
+@media(max-width:768px){
+
+.nav{
+
+padding:20px;
+
+}
+
+.links{
+
+display:none;
+
+}
+
+}
